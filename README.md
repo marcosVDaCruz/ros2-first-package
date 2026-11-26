@@ -1,6 +1,6 @@
-# Meu Primeiro Pacote ROS 2 em Python
+# Meu Primeiro Pacote ROS 2
 
-## Sobre o projeto
+## Sobre
 
 Este projeto foi desenvolvido durante meus estudos de ROS 2, com o objetivo de compreender os conceitos fundamentais de Nodes, Topics, Publishers e Subscribers.
 
@@ -77,3 +77,4 @@ ros2 run meu_primeiro_no assinante
 ## Autor
 
 Estudante de Ciência da Computação, desenvolvendo conhecimentos em robótica, ROS 2, programação e sistemas autônomos.
+Objetivo com este estudo é desenvolver um drone autônomo com a tecnologia do ROS2.
